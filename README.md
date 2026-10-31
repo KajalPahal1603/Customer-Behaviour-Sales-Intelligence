@@ -152,5 +152,65 @@ This project demonstrates how retail transaction data can be used to understand 
 
 \- Explore additional customer retention and purchasing behaviour metrics.
 
+\## Key Business Insights
 
+
+
+The analysis identified several important patterns in retail sales and customer behaviour:
+
+
+
+1\. \*\*Peak Sales Period:\*\* November 2011 recorded the highest monthly revenue, indicating a strong sales period before December.
+
+
+
+2\. \*\*Revenue Concentration by Country:\*\* The United Kingdom contributed \*\*84.61%\*\* of total revenue, showing that the business is highly dependent on its domestic market.
+
+
+
+3\. \*\*Top Revenue Item:\*\* DOTCOM POSTAGE generated the highest revenue among the analysed stock-code and description combinations. As this appears to be a postage-related charge, further product-only analysis is recommended.
+
+
+
+4\. \*\*Repeat Purchasing Behaviour:\*\* \*\*65.58%\*\* of identifiable customers had more than one recorded invoice, suggesting substantial repeat purchasing activity.
+
+
+
+5\. \*\*Average Order Value:\*\* The preliminary AOV was \*\*£534.40\*\* per invoice. This figure requires validation of cancellation and return treatment before being used as a final business KPI.
+
+
+
+6\. \*\*Customer Segmentation:\*\* The \*\*Champions\*\* segment contributed \*\*64.59%\*\* of revenue within the RFM analysis population, highlighting the importance of high-value customers.
+
+
+
+\## Business Recommendations
+
+
+
+\- \*\*Customer Retention:\*\* Prioritise retention initiatives for Champions and Loyal Customers through relevant rewards and personalised engagement.
+
+\- \*\*Re-engagement:\*\* Test targeted campaigns for At Risk customers to encourage repeat purchases.
+
+\- \*\*Market Diversification:\*\* Explore opportunities in international markets to reduce dependence on UK revenue.
+
+\- \*\*Seasonal Planning:\*\* Investigate the November sales peak and use the findings to inform inventory and promotional planning.
+
+\- \*\*Product Performance:\*\* Separate postage and other non-product charges from merchandise revenue to identify genuine top-performing products.
+
+
+
+\## Analysis Limitations
+
+
+
+\- December 2010 and December 2011 contain partial-month data, affecting monthly comparisons.
+
+\- Transactions with missing CustomerIDs were excluded from customer-level and RFM analysis.
+
+\- RFM segmentation uses custom rule-based scores.
+
+\- Cancellation and return handling requires final validation for some exploratory KPIs.
+
+\- The recommendations are based on observed patterns and should be tested before implementation.
 
